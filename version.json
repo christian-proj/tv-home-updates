@@ -1,8 +1,8 @@
 {
- "code": 9,
- "version": "1.7",
- "datei": "tvhome-1.7.apk",
- "groesse": 24112316,
- "sha256": "61a20e566ee7d17b866b86f036aaa2b86f1e853d56289cde301322785165cf73",
- "neu": "Handy-App mit Fernbedienung, Zettel und Timer. Updates direkt am Fernseher."
+ "code": 10,
+ "version": "1.8",
+ "datei": "tvhome-1.8.apk",
+ "groesse": 27685544,
+ "sha256": "586c2e5c4505b63ccee0b9ef5eebcabaa3369689b55b25d05a6e855662cd9af6",
+ "neu": "17 Easter Eggs mit neuem UFO. Der Admin kann sie ausschalten oder sofort starten."
 }
