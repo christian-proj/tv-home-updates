@@ -1,16 +1,16 @@
 {
- "code": 12,
- "version": "2.0",
- "datei": "tvhome-2.0.apk",
- "groesse": 27747318,
- "sha256": "66c795d22234fcaaaa486ab37e140f89c50a101efc6b34d03d456c83e818f399",
- "neu": "Große neue Mitternachts-Show, Raketen und Neujahrsgrüße vom Handy, Silvester-Rätsel.",
+ "code": 13,
+ "version": "2.1",
+ "datei": "tvhome-2.1.apk",
+ "groesse": 27751414,
+ "sha256": "a0b12d91172c4fa87462dcf3d02d7e0f77ccb260d6d8bb2c33ffd85e393f63ca",
+ "neu": "Updates melden sich als Nachricht, auch über YouTube und Netflix.",
  "liste": [
+  "Neue Updates melden sich als Nachricht, auch über YouTube, Netflix und anderen Apps",
   "Neue Mitternachts-Show: Zahlen schlagen ein, die Jahreszahl entsteht aus Funken, großes Finale um 0:02 Uhr",
   "Raketen vom Handy starten, mit eurem Namen am Himmel",
   "Neujahrsgrüße vom Handy fliegen nach Mitternacht durchs Bild",
   "Von 23 bis 0 Uhr: Silvester-Rätsel und Rückblick mit euren Fotos",
-  "Eigenes Lied für Mitternacht direkt vom Handy",
-  "Updates melden sich von selbst und zeigen, was neu ist"
+  "Eigenes Lied für Mitternacht direkt vom Handy"
  ]
 }
