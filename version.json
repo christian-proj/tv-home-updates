@@ -1,17 +1,15 @@
 {
- "code": 14,
- "version": "2.2",
- "datei": "tvhome-2.2.apk",
- "groesse": 27751414,
- "sha256": "dcd89864a66d27f49220fe8428a4e63827c9c23d85c2e5a9eb29102d86c9be7e",
- "neu": "Admin-Handy: Dein Handy sieht alles und steuert die Sperre am Fernseher.",
+ "code": 15,
+ "version": "3.0",
+ "datei": "tvhome-3.0.apk",
+ "groesse": 28714857,
+ "sha256": "4aa7c6100236a83edabf3bae9c8c83cf198635ef8eda49534ca5da82d0a301ec",
+ "neu": "Seestadt: das große Brettspiel in 3D für die ganze Familie.",
  "liste": [
-  "Admin-Handy: Dein Handy sieht alles und kann die Sperre am Fernseher kurz ausschalten",
-  "Neue Updates melden sich als Nachricht, auch über YouTube, Netflix und anderen Apps",
-  "Neue Mitternachts-Show: Zahlen schlagen ein, die Jahreszahl entsteht aus Funken, großes Finale um 0:02 Uhr",
-  "Raketen vom Handy starten, mit eurem Namen am Himmel",
-  "Neujahrsgrüße vom Handy fliegen nach Mitternacht durchs Bild",
-  "Von 23 bis 0 Uhr: Silvester-Rätsel und Rückblick mit euren Fotos",
-  "Eigenes Lied für Mitternacht direkt vom Handy"
+  "Seestadt: das große Brettspiel in 3D auf dem Bergsee, für 2 bis 6 Spieler",
+  "Würfeln, laufen, kaufen, bauen und handeln: alles am eigenen Handy",
+  "Fehlt jemand? Computer-Spieler machen mit",
+  "Das Spiel wird gespeichert, ihr könnt jederzeit weiterspielen",
+  "Hausregeln, Spieldauer und eigene Straßennamen"
  ]
 }
