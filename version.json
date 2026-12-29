@@ -1,8 +1,8 @@
 {
- "code": 10,
- "version": "1.8",
- "datei": "tvhome-1.8.apk",
- "groesse": 27685544,
- "sha256": "586c2e5c4505b63ccee0b9ef5eebcabaa3369689b55b25d05a6e855662cd9af6",
- "neu": "17 Easter Eggs mit neuem UFO. Der Admin kann sie ausschalten oder sofort starten."
+ "code": 11,
+ "version": "1.9",
+ "datei": "tvhome-1.9.apk",
+ "groesse": 27722614,
+ "sha256": "3daacb01dbdf42fd3cb4dd95192dc557d5b15d790e5bf42c01173a696b5cab59",
+ "neu": "Quiz mit den Handys, Familienkalender, Easter-Egg-Sammlung und Nachrichten untereinander."
 }
