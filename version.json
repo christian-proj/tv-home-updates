@@ -1,11 +1,12 @@
 {
- "code": 13,
- "version": "2.1",
- "datei": "tvhome-2.1.apk",
+ "code": 14,
+ "version": "2.2",
+ "datei": "tvhome-2.2.apk",
  "groesse": 27751414,
- "sha256": "a0b12d91172c4fa87462dcf3d02d7e0f77ccb260d6d8bb2c33ffd85e393f63ca",
- "neu": "Updates melden sich als Nachricht, auch über YouTube und Netflix.",
+ "sha256": "dcd89864a66d27f49220fe8428a4e63827c9c23d85c2e5a9eb29102d86c9be7e",
+ "neu": "Admin-Handy: Dein Handy sieht alles und steuert die Sperre am Fernseher.",
  "liste": [
+  "Admin-Handy: Dein Handy sieht alles und kann die Sperre am Fernseher kurz ausschalten",
   "Neue Updates melden sich als Nachricht, auch über YouTube, Netflix und anderen Apps",
   "Neue Mitternachts-Show: Zahlen schlagen ein, die Jahreszahl entsteht aus Funken, großes Finale um 0:02 Uhr",
   "Raketen vom Handy starten, mit eurem Namen am Himmel",
