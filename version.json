@@ -1,15 +1,15 @@
 {
- "code": 15,
- "version": "3.0",
- "datei": "tvhome-3.0.apk",
- "groesse": 28714857,
- "sha256": "4aa7c6100236a83edabf3bae9c8c83cf198635ef8eda49534ca5da82d0a301ec",
- "neu": "Seestadt: das große Brettspiel in 3D für die ganze Familie.",
+ "code": 16,
+ "version": "3.1",
+ "datei": "tvhome-3.1.apk",
+ "groesse": 29747659,
+ "sha256": "f845313bca5394ebc831c13b401a98f4343c1e4fecd771c5e223840e917a04e6",
+ "neu": "Seestadt: Filmszenen, Gäste per QR-Code, Miet-Duell und mehr.",
  "liste": [
-  "Seestadt: das große Brettspiel in 3D auf dem Bergsee, für 2 bis 6 Spieler",
-  "Würfeln, laufen, kaufen, bauen und handeln: alles am eigenen Handy",
-  "Fehlt jemand? Computer-Spieler machen mit",
-  "Das Spiel wird gespeichert, ihr könnt jederzeit weiterspielen",
-  "Hausregeln, Spieldauer und eigene Straßennamen"
+  "Seestadt: neue Filmszenen mit Küstenwache, Riesenkrake, UFO und Katapult",
+  "Gäste spielen mit: QR-Code am Fernseher scannen, Name und Figur wählen",
+  "Extras: Miet-Duell, Ereignisse, geheime Aufträge und Schnelles Spiel",
+  "Gefängnis-Insel in 3D, Emojis, Siegerpodest, Statistik und Bestenliste",
+  "Kleinere Figuren, ruhigeres Brett und Schnee zu Silvester"
  ]
 }
