@@ -1,15 +1,15 @@
 {
- "code": 21,
- "version": "3.6",
- "datei": "tvhome-3.6.apk",
- "groesse": 32428409,
- "sha256": "7f311d708f10fda51126214fe1f376ebe40722e642d1a13774b4249bad926f00",
- "neu": "Schach auf dem großen Brett, Aufgaben mit Sternen und TV Home auf dem iPhone.",
+ "code": 22,
+ "version": "3.7",
+ "datei": "tvhome-3.7.apk",
+ "groesse": 32490484,
+ "sha256": "c4e2b82c0f2274a13522549753a169c4772bd63175e1c32e3135ecafc0b7d59d",
+ "neu": "Vier neue Spiele, Sprachnachrichten vom Handy und Schachpartien nochmal ansehen.",
  "liste": [
-  "Schach: zu zweit am Handy oder allein gegen den Fernseher, mit großem Brett am TV",
-  "Aufgaben: am Handy eintragen und abhaken, dafür gibt es Sterne",
-  "Siegerehrung: Sonntag um 18 Uhr zeigt der Fernseher den Star der Woche",
-  "Familienziel: gemeinsam Sterne sammeln, zum Beispiel für einen Pizza-Abend",
-  "iPhone: TV Home geht jetzt auch dort, einfach den QR-Code scannen"
+  "Vier neue Spiele: Schiffe versenken, Vier gewinnt, Spion und Imposter",
+  "Sprachnachrichten: am Handy gedrückt halten und sprechen, der Fernseher spielt sie sofort ab",
+  "Schach: Partie nochmal ansehen, mit dem größten Fehler und dem besseren Zug",
+  "Spiele haben jetzt eine eigene Seite, am Fernseher und am Handy",
+  "Leichter Modus für ältere Fernseher: Einstellungen › Aussehen"
  ]
 }
