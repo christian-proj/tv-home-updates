@@ -1,13 +1,14 @@
 {
- "code": 17,
- "version": "3.2",
- "datei": "tvhome-3.2.apk",
- "groesse": 30104221,
- "sha256": "39128e622e6b34339682e3cc6c1b1672388f720277a7361b0b9b6ffa773abe83",
- "neu": "Bingo mit Trommel: Karte am Handy, Gäste spielen per QR-Code mit.",
+ "code": 18,
+ "version": "3.3",
+ "datei": "tvhome-3.3.apk",
+ "groesse": 30124701,
+ "sha256": "aca661a7242d86b7aaac076958cbe4c14651c38442837c471662aa1ae22464a7",
+ "neu": "Goldener Countdown bis Mitternacht, sichere Erinnerungen und das große Bingo-Update.",
  "liste": [
-  "Bingo: Eine Trommel zieht die Kugeln, jeder hat seine Karte am Handy",
-  "Gäste spielen Bingo ohne App mit: einfach den QR-Code scannen",
-  "Ziel, Tempo und automatisches Ankreuzen wählt ihr selbst"
+  "Goldener Countdown bis Mitternacht, zu jeder vollen Stunde über den ganzen Bildschirm",
+  "Erinnerungen kommen nach, wenn der Fernseher aus war. Zahnrad › Erinnerungen prüfen",
+  "Bingo: drei Karten zur Auswahl, Große Runde mit drei Preisen und neue Muster",
+  "Bingo: Podest und Bestenliste, der Host stellt alles am Handy ein"
  ]
 }
