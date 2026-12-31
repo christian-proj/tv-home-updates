@@ -1,14 +1,14 @@
 {
- "code": 18,
- "version": "3.3",
- "datei": "tvhome-3.3.apk",
- "groesse": 30124701,
- "sha256": "aca661a7242d86b7aaac076958cbe4c14651c38442837c471662aa1ae22464a7",
- "neu": "Goldener Countdown bis Mitternacht, sichere Erinnerungen und das große Bingo-Update.",
+ "code": 19,
+ "version": "3.4",
+ "datei": "tvhome-3.4.apk",
+ "groesse": 32354545,
+ "sha256": "aba88fecf5f352653e0aeb16bd8a1817f539f15858166d176fb451346e18f04e",
+ "neu": "Drei neue Spiele: Handy-Rennen, Bomben-Alarm und Werwolf. Dazu eure eigene Musik.",
  "liste": [
-  "Goldener Countdown bis Mitternacht, zu jeder vollen Stunde über den ganzen Bildschirm",
-  "Erinnerungen kommen nach, wenn der Fernseher aus war. Zahnrad › Erinnerungen prüfen",
-  "Bingo: drei Karten zur Auswahl, Große Runde mit drei Preisen und neue Muster",
-  "Bingo: Podest und Bestenliste, der Host stellt alles am Handy ein"
+  "Handy-Rennen: Kipp dein Handy wie ein Lenkrad, vier Strecken, bis zu 8 Autos",
+  "Bomben-Alarm: Wort zur Kategorie sagen, tippen und weg damit, auch mit eigenen Kategorien",
+  "Werwolf: geheime Rollen am Handy, der Fernseher erzählt die Geschichte (ab 5 Leuten)",
+  "Eigene Musik: am Handy unter Einstellungen › Ton eure Lieder aussuchen"
  ]
 }
