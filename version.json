@@ -1,11 +1,12 @@
 {
- "code": 20,
- "version": "3.5",
- "datei": "tvhome-3.5.apk",
- "groesse": 32399664,
- "sha256": "828752f129c768c29653c38734c6cc2259ac397399c08a82fee876b81f023b39",
- "neu": "Aufgaben mit Sternen und Siegerehrung, und TV Home auf dem iPhone.",
+ "code": 21,
+ "version": "3.6",
+ "datei": "tvhome-3.6.apk",
+ "groesse": 32428409,
+ "sha256": "7f311d708f10fda51126214fe1f376ebe40722e642d1a13774b4249bad926f00",
+ "neu": "Schach auf dem großen Brett, Aufgaben mit Sternen und TV Home auf dem iPhone.",
  "liste": [
+  "Schach: zu zweit am Handy oder allein gegen den Fernseher, mit großem Brett am TV",
   "Aufgaben: am Handy eintragen und abhaken, dafür gibt es Sterne",
   "Siegerehrung: Sonntag um 18 Uhr zeigt der Fernseher den Star der Woche",
   "Familienziel: gemeinsam Sterne sammeln, zum Beispiel für einen Pizza-Abend",
