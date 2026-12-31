@@ -1,14 +1,14 @@
 {
- "code": 19,
- "version": "3.4",
- "datei": "tvhome-3.4.apk",
- "groesse": 32354545,
- "sha256": "aba88fecf5f352653e0aeb16bd8a1817f539f15858166d176fb451346e18f04e",
- "neu": "Drei neue Spiele: Handy-Rennen, Bomben-Alarm und Werwolf. Dazu eure eigene Musik.",
+ "code": 20,
+ "version": "3.5",
+ "datei": "tvhome-3.5.apk",
+ "groesse": 32399664,
+ "sha256": "828752f129c768c29653c38734c6cc2259ac397399c08a82fee876b81f023b39",
+ "neu": "Aufgaben mit Sternen und Siegerehrung, und TV Home auf dem iPhone.",
  "liste": [
-  "Handy-Rennen: Kipp dein Handy wie ein Lenkrad, vier Strecken, bis zu 8 Autos",
-  "Bomben-Alarm: Wort zur Kategorie sagen, tippen und weg damit, auch mit eigenen Kategorien",
-  "Werwolf: geheime Rollen am Handy, der Fernseher erzählt die Geschichte (ab 5 Leuten)",
-  "Eigene Musik: am Handy unter Einstellungen › Ton eure Lieder aussuchen"
+  "Aufgaben: am Handy eintragen und abhaken, dafür gibt es Sterne",
+  "Siegerehrung: Sonntag um 18 Uhr zeigt der Fernseher den Star der Woche",
+  "Familienziel: gemeinsam Sterne sammeln, zum Beispiel für einen Pizza-Abend",
+  "iPhone: TV Home geht jetzt auch dort, einfach den QR-Code scannen"
  ]
 }
