@@ -1,13 +1,13 @@
 {
- "code": 24,
- "version": "3.9",
- "datei": "tvhome-3.9.apk",
- "groesse": 33453956,
- "sha256": "cf9a06f002921c3dcbc093a254c52f903e9d9a000cedba9c52d43c6f4b250cc9",
- "neu": "Drei neue Spiele: Minigolf, Darts und Reaktions-Chaos.",
+ "code": 25,
+ "version": "4.0",
+ "datei": "tvhome-4.0.apk",
+ "groesse": 33482690,
+ "sha256": "506371bb1631d206dd926e9707e303f68985194f05a291bd248accb66e6b84bc",
+ "neu": "100 neue Mini-Spiele für Reaktions-Chaos.",
  "liste": [
-  "Reaktions-Chaos: 13 blitzschnelle Mini-Spiele für bis zu 12 Leute",
-  "Minigolf: neun Bahnen mit Windmühle, Vulkan und Tunnel, das Handy ist der Schläger",
-  "Darts: 301, 501 oder meiste Punkte, geworfen wird mit dem Handy"
+  "Reaktions-Chaos: 100 neue Mini-Spiele, jetzt sind es 113",
+  "Neu dabei: Wörter, Rechnen, Fernseher-Aufgaben, Merken und Geschicklichkeit",
+  "Jedes kommt erst wieder dran, wenn alle anderen dran waren. Auf Wunsch mit 30 Runden"
  ]
 }
