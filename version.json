@@ -1,15 +1,13 @@
 {
- "code": 22,
- "version": "3.7",
- "datei": "tvhome-3.7.apk",
- "groesse": 32490484,
- "sha256": "c4e2b82c0f2274a13522549753a169c4772bd63175e1c32e3135ecafc0b7d59d",
- "neu": "Vier neue Spiele, Sprachnachrichten vom Handy und Schachpartien nochmal ansehen.",
+ "code": 23,
+ "version": "3.8",
+ "datei": "tvhome-3.8.apk",
+ "groesse": 33105307,
+ "sha256": "6efab5b7237a4e46917b38c87d920ab2eaa6c5f6f6dc7e330bfc55ba13debd2b",
+ "neu": "Zwei neue Spiele: Stadt, Land, Fluss und Handy-Bowling.",
  "liste": [
-  "Vier neue Spiele: Schiffe versenken, Vier gewinnt, Spion und Imposter",
-  "Sprachnachrichten: am Handy gedrückt halten und sprechen, der Fernseher spielt sie sofort ab",
-  "Schach: Partie nochmal ansehen, mit dem größten Fehler und dem besseren Zug",
-  "Spiele haben jetzt eine eigene Seite, am Fernseher und am Handy",
-  "Leichter Modus für ältere Fernseher: Einstellungen › Aussehen"
+  "Stadt, Land, Fluss: alle schreiben gleichzeitig am Handy, der Fernseher zählt die Punkte",
+  "Handy-Bowling: Handy schwingen oder wischen, die Kugel rollt am Fernseher",
+  "Beide Spiele auch für Gäste und das iPhone, dazu eigene Kategorien"
  ]
 }
