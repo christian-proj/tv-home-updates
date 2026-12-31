@@ -1,13 +1,13 @@
 {
- "code": 23,
- "version": "3.8",
- "datei": "tvhome-3.8.apk",
- "groesse": 33105307,
- "sha256": "6efab5b7237a4e46917b38c87d920ab2eaa6c5f6f6dc7e330bfc55ba13debd2b",
- "neu": "Zwei neue Spiele: Stadt, Land, Fluss und Handy-Bowling.",
+ "code": 24,
+ "version": "3.9",
+ "datei": "tvhome-3.9.apk",
+ "groesse": 33453956,
+ "sha256": "cf9a06f002921c3dcbc093a254c52f903e9d9a000cedba9c52d43c6f4b250cc9",
+ "neu": "Drei neue Spiele: Minigolf, Darts und Reaktions-Chaos.",
  "liste": [
-  "Stadt, Land, Fluss: alle schreiben gleichzeitig am Handy, der Fernseher zählt die Punkte",
-  "Handy-Bowling: Handy schwingen oder wischen, die Kugel rollt am Fernseher",
-  "Beide Spiele auch für Gäste und das iPhone, dazu eigene Kategorien"
+  "Reaktions-Chaos: 13 blitzschnelle Mini-Spiele für bis zu 12 Leute",
+  "Minigolf: neun Bahnen mit Windmühle, Vulkan und Tunnel, das Handy ist der Schläger",
+  "Darts: 301, 501 oder meiste Punkte, geworfen wird mit dem Handy"
  ]
 }
