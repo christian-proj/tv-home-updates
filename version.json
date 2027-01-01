@@ -1,13 +1,19 @@
 {
- "code": 26,
- "version": "4.1",
- "datei": "tvhome-4.1.apk",
- "groesse": 33503305,
- "sha256": "917289e8f1c5a4bd258fbda627e2185edeaad530b2bf73556fc41c56c03d0065",
- "neu": "Snake-Arena und Guten-Morgen-Bild.",
+ "code": 27,
+ "version": "4.2",
+ "datei": "tvhome-4.2.apk",
+ "groesse": 33589897,
+ "sha256": "fcdc2d34adb4e5374187a7bd37999e35438b0bd532704b97632baec1c41e3638",
+ "neu": "Glücksrad, Turnier und sechs neue Spiele: Eins!, Raus hier!, Leiterspiel XXL, Merk-Paare, Leucht-Schlangen und Farben-Reich.",
  "liste": [
-  "Neues Spiel: Snake-Arena, alle Schlangen gleichzeitig auf dem Fernseher",
-  "Guten-Morgen-Bild: Wetter, Termine und Aufgaben, wenn der Fernseher morgens angeht",
-  "Das Morgenbild stellst du ein unter Familie & Spiele oder am Handy im Kalender"
+  "Turnier: 3, 5 oder 7 kurze Spiele hintereinander, mit Zwischenstand und großer Siegerehrung",
+  "Glücksrad: Der Fernseher sucht ein Spiel aus, das zu euch passt, und startet es direkt",
+  "Kartenspiel Eins!: 1 bis 10 Leute, deine Karten siehst nur du am Handy, mit allen Regeln und 11 Hausregeln",
+  "Leucht-Schlangen: Lichter fressen, Turbo zünden und den anderen den Weg abschneiden",
+  "Farben-Reich: Schleifen ziehen und das größte Land erobern",
+  "Raus hier!: Würfeln durch Schütteln, rauswerfen und alle Figuren nach Hause bringen, für bis zu 6 Leute",
+  "Leiterspiel XXL: Leitern, Rutschen und Überraschungen auf einem Feld, das jedes Mal anders ist",
+  "Merk-Paare: Zwei gleiche Karten finden, auf Wunsch mit euren eigenen Fotos",
+  "Bingo: Der Host kann die Zahlen laut ansagen lassen"
  ]
 }
