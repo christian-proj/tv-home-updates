@@ -1,19 +1,14 @@
 {
- "code": 27,
- "version": "4.2",
- "datei": "tvhome-4.2.apk",
- "groesse": 33589897,
- "sha256": "fcdc2d34adb4e5374187a7bd37999e35438b0bd532704b97632baec1c41e3638",
- "neu": "Glücksrad, Turnier und sechs neue Spiele: Eins!, Raus hier!, Leiterspiel XXL, Merk-Paare, Leucht-Schlangen und Farben-Reich.",
+ "code": 28,
+ "version": "4.3",
+ "datei": "tvhome-4.3.apk",
+ "groesse": 33594142,
+ "sha256": "3e4da85e362986b02fdb6ae6464d3dcb319432e2edd44f2f75036d2cc8057e59",
+ "neu": "Musik-Knopf auf dem Startbildschirm und ein Küchen-Timer, der laut ansagt, was fertig ist.",
  "liste": [
-  "Turnier: 3, 5 oder 7 kurze Spiele hintereinander, mit Zwischenstand und großer Siegerehrung",
-  "Glücksrad: Der Fernseher sucht ein Spiel aus, das zu euch passt, und startet es direkt",
-  "Kartenspiel Eins!: 1 bis 10 Leute, deine Karten siehst nur du am Handy, mit allen Regeln und 11 Hausregeln",
-  "Leucht-Schlangen: Lichter fressen, Turbo zünden und den anderen den Weg abschneiden",
-  "Farben-Reich: Schleifen ziehen und das größte Land erobern",
-  "Raus hier!: Würfeln durch Schütteln, rauswerfen und alle Figuren nach Hause bringen, für bis zu 6 Leute",
-  "Leiterspiel XXL: Leitern, Rutschen und Überraschungen auf einem Feld, das jedes Mal anders ist",
-  "Merk-Paare: Zwei gleiche Karten finden, auf Wunsch mit euren eigenen Fotos",
-  "Bingo: Der Host kann die Zahlen laut ansagen lassen"
+  "Musik-Knopf: Auf dem Startbildschirm nach oben drücken und die Musik mit einem Klick aus- oder einschalten",
+  "Küchen-Timer am Fernseher: Pizza, Nudeln, Eier oder eine andere Zeit direkt mit der Fernbedienung starten",
+  "Der Fernseher sagt an, was fertig ist. Ein laufender Film wird dafür kurz leiser",
+  "Timer verlängern: am Fernseher oder am Handy mit +5"
  ]
 }
