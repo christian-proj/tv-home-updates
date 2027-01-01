@@ -1,13 +1,13 @@
 {
- "code": 25,
- "version": "4.0",
- "datei": "tvhome-4.0.apk",
- "groesse": 33482690,
- "sha256": "506371bb1631d206dd926e9707e303f68985194f05a291bd248accb66e6b84bc",
- "neu": "100 neue Mini-Spiele für Reaktions-Chaos.",
+ "code": 26,
+ "version": "4.1",
+ "datei": "tvhome-4.1.apk",
+ "groesse": 33503305,
+ "sha256": "917289e8f1c5a4bd258fbda627e2185edeaad530b2bf73556fc41c56c03d0065",
+ "neu": "Snake-Arena und Guten-Morgen-Bild.",
  "liste": [
-  "Reaktions-Chaos: 100 neue Mini-Spiele, jetzt sind es 113",
-  "Neu dabei: Wörter, Rechnen, Fernseher-Aufgaben, Merken und Geschicklichkeit",
-  "Jedes kommt erst wieder dran, wenn alle anderen dran waren. Auf Wunsch mit 30 Runden"
+  "Neues Spiel: Snake-Arena, alle Schlangen gleichzeitig auf dem Fernseher",
+  "Guten-Morgen-Bild: Wetter, Termine und Aufgaben, wenn der Fernseher morgens angeht",
+  "Das Morgenbild stellst du ein unter Familie & Spiele oder am Handy im Kalender"
  ]
 }
