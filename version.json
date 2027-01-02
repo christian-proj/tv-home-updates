@@ -1,12 +1,13 @@
 {
- "code": 30,
- "version": "4.5",
- "datei": "tvhome-4.5.apk",
- "groesse": 33635440,
- "sha256": "85afa6b9ba53921d07a4981ada11d42026f3e3ed30f91b3e10798de7f409981e",
- "neu": "Zwei Malspiele: Malen und Raten und Mal-Post. Ihr malt am Handy, der Fernseher zeigt es.",
+ "code": 31,
+ "version": "4.6",
+ "datei": "tvhome-4.6.apk",
+ "groesse": 33660093,
+ "sha256": "c5d19818efec286d3a57a8de1a01f96ba3c0e3e604bd9ccc316121a26c661c1f",
+ "neu": "Gute-Nacht-Knopf, Familien-Liga mit Champion und Backgammon.",
  "liste": [
-  "Malen und Raten: Einer malt am Handy, der Fernseher zeigt es live, und alle raten um die Wette",
-  "Mal-Post: Satz schreiben, malen, erraten, wieder malen. Am Ende zeigt der Fernseher, was daraus geworden ist"
+  "Gute Nacht: Der Fernseher sagt, was morgen ansteht, wird langsam dunkel und geht aus",
+  "Familien-Liga: Siege aus allen Spielen geben Punkte, der Champion steht auf dem Startbildschirm",
+  "Backgammon: zu zweit oder allein gegen den Fernseher"
  ]
 }
