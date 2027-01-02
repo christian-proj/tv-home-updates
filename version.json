@@ -1,12 +1,12 @@
 {
- "code": 29,
- "version": "4.4",
- "datei": "tvhome-4.4.apk",
- "groesse": 33606502,
- "sha256": "99af70212e368044c5f14d395cc3f0a89b1b0c29e380a25a3a57d94ace386cb1",
- "neu": "Was essen wir? und Ich bin zu Hause: gemeinsam das Essen aussuchen und vom Fernseher begrüßt werden.",
+ "code": 30,
+ "version": "4.5",
+ "datei": "tvhome-4.5.apk",
+ "groesse": 33635440,
+ "sha256": "85afa6b9ba53921d07a4981ada11d42026f3e3ed30f91b3e10798de7f409981e",
+ "neu": "Zwei Malspiele: Malen und Raten und Mal-Post. Ihr malt am Handy, der Fernseher zeigt es.",
  "liste": [
-  "Was essen wir?: Jeder schlägt am Handy etwas vor, dann stimmt ihr ab oder das Glücksrad entscheidet",
-  "Ich bin zu Hause: Ein Knopf am Handy, und der Fernseher begrüßt dich mit Namen, Wetter, Terminen und Aufgaben"
+  "Malen und Raten: Einer malt am Handy, der Fernseher zeigt es live, und alle raten um die Wette",
+  "Mal-Post: Satz schreiben, malen, erraten, wieder malen. Am Ende zeigt der Fernseher, was daraus geworden ist"
  ]
 }
