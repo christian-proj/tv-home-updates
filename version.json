@@ -1,14 +1,12 @@
 {
- "code": 28,
- "version": "4.3",
- "datei": "tvhome-4.3.apk",
- "groesse": 33594142,
- "sha256": "3e4da85e362986b02fdb6ae6464d3dcb319432e2edd44f2f75036d2cc8057e59",
- "neu": "Musik-Knopf auf dem Startbildschirm und ein Küchen-Timer, der laut ansagt, was fertig ist.",
+ "code": 29,
+ "version": "4.4",
+ "datei": "tvhome-4.4.apk",
+ "groesse": 33606502,
+ "sha256": "99af70212e368044c5f14d395cc3f0a89b1b0c29e380a25a3a57d94ace386cb1",
+ "neu": "Was essen wir? und Ich bin zu Hause: gemeinsam das Essen aussuchen und vom Fernseher begrüßt werden.",
  "liste": [
-  "Musik-Knopf: Auf dem Startbildschirm nach oben drücken und die Musik mit einem Klick aus- oder einschalten",
-  "Küchen-Timer am Fernseher: Pizza, Nudeln, Eier oder eine andere Zeit direkt mit der Fernbedienung starten",
-  "Der Fernseher sagt an, was fertig ist. Ein laufender Film wird dafür kurz leiser",
-  "Timer verlängern: am Fernseher oder am Handy mit +5"
+  "Was essen wir?: Jeder schlägt am Handy etwas vor, dann stimmt ihr ab oder das Glücksrad entscheidet",
+  "Ich bin zu Hause: Ein Knopf am Handy, und der Fernseher begrüßt dich mit Namen, Wetter, Terminen und Aufgaben"
  ]
 }
